@@ -83,7 +83,7 @@ I believe in learning through practical implementation, experimentation and cont
 
 <a href="https://github.com/mrakesh-1811/ArchTwin-AI">
 <img src="./assets/archtwin-v4-architecture.png" width="100%" alt="ArchTwin AI V4.0 - AI-generated Architectural Concept"/>
-</a>
+</a> 
 
 <br/><br/>
 
