@@ -422,125 +422,224 @@ The table describes the intended learning scope. See the live application and so
 
 ---
 
+
 <!-- ================= TECH STACK ================= -->
 
 ## 💻 05 — Tech Stack & Skills
 
-<table width="100%">
+<div align="center">
 
-<tr>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Agentic+AI+%7C+RAG+%7C+MCP;Architectural+Intelligence+%26+Digital+Twins;Smart+%26+Sustainable+Infrastructure"/>
 
-<td width="50%" valign="top">
+</div>
 
-<h3>⌘ Programming</h3>
+### ◈ Artificial Intelligence & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js&theme=dark" height="38"/>
+<img src="https://skillicons.dev/icons?i=python,sklearn&theme=dark"/>
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-164E63?style=for-the-badge)
+![ML](https://img.shields.io/badge/Machine_Learning-581C87?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-0D1117?style=for-the-badge)
+![GenAI](https://img.shields.io/badge/Generative_AI-0D1117?style=for-the-badge)
+![Predictive Modeling](https://img.shields.io/badge/Predictive_Modeling-0D1117?style=for-the-badge)
+![Neural Networks](https://img.shields.io/badge/Neural_Networks-0D1117?style=for-the-badge)
+
+**Technical Knowledge**
+
+Python · Scikit-learn · Random Forest · Gradient Boosting · Regression · Feature Engineering · Model Evaluation
+
+---
+
+### ◇ AI × Architecture & Digital Twins
+
+<img src="https://skillicons.dev/icons?i=blender&theme=dark"/>
+
+![Digital Twins](https://img.shields.io/badge/Digital_Twins-164E63?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/Architectural_Intelligence-581C87?style=for-the-badge)
+![3D Modeling](https://img.shields.io/badge/3D_Modeling-0D1117?style=for-the-badge&logo=blender&logoColor=F5792A)
+![Smart Buildings](https://img.shields.io/badge/Smart_Buildings-0D1117?style=for-the-badge)
+![Energy Optimization](https://img.shields.io/badge/Energy_Optimization-0D1117?style=for-the-badge)
+![GLB](https://img.shields.io/badge/GLB_%2F_glTF-0D1117?style=for-the-badge)
+
+**Applied Skills**
+
+- Blender and 3D Modeling
+- Architectural Visualization
+- Interactive 3D Visualization
+- Digital Twin Development
+- Conceptual Space Optimization
+- Smart Building Analytics
+- Energy Optimization
+- Occupancy Forecasting
+- Spatial Computing
+
+**Currently Exploring**
+
+BIM · IFC · AutoCAD · SketchUp · Revit · Computational Design
+
+---
+
+### ◎ Agentic AI & Generative AI
+
+<img src="https://skillicons.dev/icons?i=tensorflow&theme=dark"/>
+
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-581C87?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=22D3EE)
+![LangGraph](https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-164E63?style=for-the-badge)
+![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-0D1117?style=for-the-badge)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-0D1117?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-0D1117?style=for-the-badge)
+![Keras](https://img.shields.io/badge/Keras-0D1117?style=for-the-badge&logo=keras&logoColor=D00000)
+
+**Completed IBM Coursework**
+
+| Domain | Technologies |
+|---|---|
+| Agentic AI | AI Agents, Multi-Agent Systems |
+| Agent Frameworks | LangChain, LangGraph |
+| Multi-Agent Frameworks | CrewAI, AutoGen, BeeAI |
+| Tool Integration | Model Context Protocol (MCP) |
+| Knowledge Retrieval | RAG, Vector Databases, Retrievers |
+| Generative AI | Multimodal AI Applications |
+| Deep Learning | TensorFlow, Keras, Neural Networks |
+
+> Developing practical expertise through completed coursework and experimentation.
+
+---
+
+### ⌘ Programming & Data Science
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css&theme=dark"/>
+
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=A855F7)
+![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=22D3EE)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-0D1117?style=for-the-badge&logo=plotly&logoColor=22D3EE)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-0D1117?style=for-the-badge)
+
+| Category | Skills |
+|---|---|
+| Programming | Python, C, C++, Java, JavaScript |
+| Web Development | HTML, CSS |
+| Computer Science | Data Structures, Algorithms, OOP, Operating Systems |
+| Data Processing | Pandas, NumPy |
+| Data Visualization | Matplotlib, Plotly |
+| Data Science | Data Analysis, EDA, Predictive Analytics |
+
+---
+
+### ⚙ Development & Deployment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+
+![Streamlit](https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=22D3EE)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-0D1117?style=for-the-badge&logo=github)
+![Testing](https://img.shields.io/badge/Automated_Testing-0D1117?style=for-the-badge)
+
+**Development Tools**
+
+Git · GitHub · VS Code · Streamlit · Streamlit Cloud · GitHub Pages · GitHub Actions · Pytest
+
+---
+
+### 🤖 Robotics & Embedded Systems
+
+<img src="https://skillicons.dev/icons?i=arduino,cpp,c&theme=dark"/>
+
+![Robotics](https://img.shields.io/badge/Robotics-164E63?style=for-the-badge)
+![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-0D1117?style=for-the-badge)
+![Automation](https://img.shields.io/badge/Automation-581C87?style=for-the-badge)
+
+**Applied Skills**
+
+- Arduino UNO
+- IR Sensor Integration
+- L298N Motor Driver
+- Motor Control
+- Autonomous Navigation
+- Embedded Systems
+- Sensor-Based Automation
+
+---
+
+### 🎓 Professional Coursework
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/IBM-AI_%26_MACHINE_LEARNING-054ADA?style=for-the-badge&logo=ibm&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/GOOGLE-CYBERSECURITY-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 
 <br/><br/>
 
-Python · C · C++ · Java · JavaScript
+<img src="https://img.shields.io/badge/COMPLETED_COURSES-13-22D3EE?style=for-the-badge&labelColor=0D1117"/>
 
-</td>
+</div>
 
-<td width="50%" valign="top">
+<details>
+<summary><b>Explore Completed IBM & Google Courses</b></summary>
 
-<h3>◈ AI & Machine Learning</h3>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=sklearn&theme=dark" height="38"/>
+| No. | Course | Provider |
+|---:|---|---|
+| 01 | Build AI Agents using MCP | IBM |
+| 02 | Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI | IBM |
+| 03 | Agentic AI with LangChain and LangGraph | IBM |
+| 04 | Fundamentals of Building AI Agents | IBM |
+| 05 | Build Multimodal Generative AI Applications | IBM |
+| 06 | Advanced RAG with Vector Databases and Retrievers | IBM |
+| 07 | Vector Databases for RAG: An Introduction | IBM |
+| 08 | Deep Learning with Keras and Tensorflow | IBM |
+| 09 | Build RAG Applications: Get Started | IBM |
+| 10 | Develop Generative AI Applications: Get Started | IBM |
+| 11 | Introduction to Deep Learning & Neural Networks with Keras | IBM |
+| 12 | Machine Learning with Python: Build Real-World ML Models | IBM |
+| 13 | Foundations of Cybersecurity | Google |
 
-<img src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=22D3EE"/>
+</details>
 
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=A855F7"/>
+<div align="center">
 
-<br/><br/>
+<a href="https://www.linkedin.com/in/rakesh-m-84463837b/">
+<img src="https://img.shields.io/badge/EXPLORE_MY_CREDENTIALS-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117"/>
+</a>
 
-Scikit-learn · Matplotlib · Plotly
+</div>
 
-</td>
+---
 
-</tr>
+### 📚 Currently Learning
 
-<tr>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,flask,fastapi,mysql,docker&theme=dark"/>
 
-<td width="50%" valign="top">
-
-<h3>⚙ Development</h3>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark" height="38"/>
-
-<br/><br/>
-
-Git · GitHub · Arduino · Pytest
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>☁ Deployment</h3>
-
-<img src="https://img.shields.io/badge/Streamlit_Cloud-0D1117?style=flat-square&logo=streamlit&logoColor=22D3EE"/>
-
-<img src="https://img.shields.io/badge/GitHub_Pages-0D1117?style=flat-square&logo=github&logoColor=A855F7"/>
-
-<img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=22D3EE"/>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td colspan="2">
-
-<h3>◇ AI × Architecture</h3>
-
-<img src="https://skillicons.dev/icons?i=blender&theme=dark" height="38"/>
-
-<img src="https://img.shields.io/badge/Digital_Twins-0D1117?style=flat-square&logoColor=22D3EE"/>
-
-<img src="https://img.shields.io/badge/GLB%20%2F%20glTF-0D1117?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Spatial_Computing-0D1117?style=flat-square"/>
-
-<br/><br/>
-
-**Applied:** Blender · Architectural Visualization · Digital Twins · Space Optimization
-
-<br/><br/>
-
-**Exploring:** AutoCAD · SketchUp · Revit · BIM · Computational Design
-
-</td>
-
-</tr>
-
-<tr>
-
-<td colspan="2">
-
-<h3>◎ Currently Learning</h3>
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,flask,fastapi,mysql,docker&theme=dark" height="38"/>
-
-<br/><br/>
-
-Deep Learning · Computer Vision · Backend Development
-
-</td>
-
-</tr>
-
-</table>
+- PyTorch and Computer Vision
+- Advanced Agentic AI Applications
+- Multi-Agent System Development
+- Backend Development and APIs
+- BIM and IFC Integration
+- Computational Architectural Design
+- Sustainable Infrastructure Intelligence
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:A855F7,100:22D3EE&height=2" width="100%"/>
+
+<br/><br/>
+
+<code>ARTIFICIAL INTELLIGENCE × ARCHITECTURE × INNOVATION</code>
+
+<br/><br/>
 
 <sub>LEARN &nbsp; / &nbsp; BUILD &nbsp; / &nbsp; INNOVATE</sub>
 
 </div>
 
 ---
+
+
 
 <!-- ================= CURRENT FOCUS ================= -->
 
